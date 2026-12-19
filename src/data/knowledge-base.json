@@ -1,0 +1,106 @@
+{
+  "studio": {
+    "name": "Maison Éterna",
+    "founded": 2016,
+    "homeBases": ["Paris", "Milan", "Dubai", "Udaipur"],
+    "annualCommissionsLimit": 18,
+    "philosophy": "Editorial wedding photography, 35mm-inspired cinema, and calm planning consultation crafted to feel effortless on the day and timeless for decades.",
+    "responseTime": "Within 24 business hours",
+    "languagesSpoken": ["English", "French", "Spanish", "Hindi", "Arabic"]
+  },
+  "services": [
+    {
+      "name": "Signature Photography",
+      "description": "Digital and optional medium-format/35mm film photography with calm editorial direction, natural light mastery, and heirloom color grading.",
+      "startingFromUSD": 8500
+    },
+    {
+      "name": "Heirloom Cinema",
+      "description": "Story-driven wedding films captured on cinema cameras and optional Super 8, with bespoke licensed soundscapes and multi-chapter edits.",
+      "startingFromUSD": 9500
+    },
+    {
+      "name": "Photo & Cinema Duo",
+      "description": "Unified photography and film teams who work as one quiet creative unit across welcome cocktails, ceremony, and reception.",
+      "startingFromUSD": 16500
+    },
+    {
+      "name": "Multi-Day Destination & Cultural Weekend",
+      "description": "Full weekend coverage for 2 to 4 days including welcome dinners, mehndi, sangeet, haldi, ceremony, reception, and farewell brunch.",
+      "startingFromUSD": 24000
+    },
+    {
+      "name": "Planning & Creative Consultation",
+      "description": "Timeline design for optimal light, venue scouting advice, floral/lighting mood direction, and trusted international planner introductions.",
+      "startingFromUSD": 4500
+    }
+  ],
+  "destinations": [
+    "Lake Como, Tuscany & Amalfi Coast (Italy)",
+    "Paris, Provence & French Riviera (France)",
+    "Santorini & Athens Riviera (Greece)",
+    "Dubai & Abu Dhabi (UAE)",
+    "Udaipur & Jaipur (India)",
+    "Uluwatu & Ubud (Bali)",
+    "Baa Atoll & North Malé Atoll (Maldives)",
+    "New York & Hudson Valley (USA)"
+  ],
+  "travelPolicy": "Travel, accommodation, and local transport for the creative team are quoted transparently at cost once the destination, guest count, and event schedule are confirmed. There are no hidden destination markups.",
+  "process": [
+    {
+      "step": 1,
+      "title": "Enquiry",
+      "summary": "Share your date, destination, guest count, and vision via our AI concierge or contact form."
+    },
+    {
+      "step": 2,
+      "title": "Consultation",
+      "summary": "A 30-minute video call with our Creative Director to check fit, walk through full galleries, and confirm availability."
+    },
+    {
+      "step": 3,
+      "title": "Planning & Light Design",
+      "summary": "We collaborate with your planner on a light-first timeline, shot flow, and optional engagement session."
+    },
+    {
+      "step": 4,
+      "title": "Wedding Weekend",
+      "summary": "Quiet, attentive presence across every ritual and spontaneous moment."
+    },
+    {
+      "step": 5,
+      "title": "Delivery & Heirlooms",
+      "summary": "Curated preview gallery within 7 days, full gallery and highlight film within 8 to 10 weeks, followed by archival linen albums."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Are you available on our wedding date?",
+      "answer": "Availability changes weekly because we only accept eighteen commissions per year. Our team confirms exact date availability personally after reviewing your enquiry."
+    },
+    {
+      "question": "Do you offer discounts?",
+      "answer": "We do not offer standard discounts; instead, our Creative Director tailors coverage scope and team size to fit your celebration thoughtfully."
+    },
+    {
+      "question": "Do you shoot film as well as digital?",
+      "answer": "Yes. Medium-format 120 film, 35mm stills, and Super 8 motion reels can be paired with digital coverage in any collection."
+    },
+    {
+      "question": "How far in advance should we book?",
+      "answer": "Most international couples reserve 9 to 18 months ahead, though we occasionally accommodate intimate elopements with shorter notice."
+    },
+    {
+      "question": "Can you cover South Asian, Middle Eastern, or multi-faith celebrations?",
+      "answer": "Yes. Our teams have extensive experience photographing and filming multi-day cultural celebrations including mehndi, sangeet, nikah, baraat, tea ceremonies, and Christian or civil vows."
+    },
+    {
+      "question": "How do you handle payments?",
+      "answer": "A 35% retainer reserves your date exclusively. The remaining balance is split across two milestones prior to the wedding weekend. Exact terms are provided in your bespoke proposal."
+    }
+  ],
+  "policies": {
+    "noInventedPromises": "Never invent exact final quotes, specific date availability, discounts, or binding booking confirmations. Always state that starting ranges are indicative and the studio team will confirm personally.",
+    "privacyNote": "Contact details are used solely to respond to your wedding enquiry and are never shared with third parties."
+  }
+}
